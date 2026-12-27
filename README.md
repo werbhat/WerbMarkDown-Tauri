@@ -1,0 +1,57 @@
+# WerbMarkDown
+
+Lecteur et éditeur Markdown, convertisseur HTML et assembleur de documents, pour Windows et Linux.
+Développé par @WerbHat.
+
+## Télécharger la version 2.6.0
+
+| Système | Fichier |
+|---|---|
+| Windows 10 et 11 (64 bits) | [WerbMarkDown-light-v2.6.0.zip](livrable/WerbMarkDown-light-v2.6.0.zip) |
+| Debian 12, Ubuntu 24.04 et plus récents (64 bits) | [WerbMarkDown-light-linux-v2.6.0.deb](livrable/WerbMarkDown-light-linux-v2.6.0.deb) |
+| Autre Linux 64 bits avec WebKitGTK 4.1 | [WerbMarkDown-light-linux-v2.6.0.tar.gz](livrable/WerbMarkDown-light-linux-v2.6.0.tar.gz) |
+
+Sur la page du fichier, cliquez sur le bouton de téléchargement (« Download raw file »).
+
+## Installer
+
+### Windows
+1. Extrayez le zip dans le dossier de votre choix.
+2. Lancez `WerbMarkDown.exe`. Aucune installation n'est nécessaire.
+
+L'application n'est pas signée. Si Windows affiche « Windows a protégé votre ordinateur », cliquez sur « Informations complémentaires », puis sur « Exécuter quand même ».
+
+Si la fenêtre ne s'ouvre pas sous Windows 10, installez [WebView2](https://developer.microsoft.com/microsoft-edge/webview2/), le composant d'affichage gratuit de Microsoft. Il est déjà présent dans Windows 11.
+
+### Linux
+- **Paquet** : `sudo apt install ./WerbMarkDown-light-linux-v2.6.0.deb`, puis ouvrez « WerbMarkDown » depuis le menu.
+- **Archive** : extrayez-la, puis lancez `./werbmarkdown`.
+
+## Ce que fait WerbMarkDown
+
+- **Lire** : onglets, sommaire, thèmes clairs et sombres, code coloré, diagrammes Mermaid et formules.
+- **Écrire** : aperçu en direct, et ruban de mise en forme (bouton « Aa ») qui insère les balises Markdown à votre place.
+- **S'organiser** : navigation dans vos dossiers, recherche par nom et par contenu, favoris et espaces de travail.
+- **Convertir** : une page web ou un fichier HTML devient un document Markdown.
+- **Assembler** : plusieurs documents Markdown, HTML, PDF et images réunis en un seul PDF ou un seul Markdown.
+- **Imprimer** ou exporter en PDF.
+
+Appuyez sur **F1** pour ouvrir l'aide : prise en main, syntaxe Markdown et raccourcis clavier.
+
+Pour un PDF assemblé fidèle, avec les diagrammes, il faut Edge ou Chrome (ou Chromium sous Linux, hors version « snap »). Sinon, la mise en page est simplifiée.
+
+## Vie privée
+
+Vos documents restent sur votre ordinateur. L'application ne se connecte à Internet que si vous lui demandez de convertir une page web, et les images distantes d'un document ne sont pas chargées.
+
+## Vérifier le téléchargement
+
+Comparez l'empreinte de votre fichier avec celle de [SHA256SUMS.txt](livrable/SHA256SUMS.txt) :
+- Windows (PowerShell) : `Get-FileHash .\WerbMarkDown-light-v2.6.0.zip`
+- Linux : `sha256sum --ignore-missing -c SHA256SUMS.txt`
+
+## En savoir plus
+
+- [Nouveautés de chaque version](CHANGELOG.md)
+- [Licences des composants utilisés](livrable/LICENCES-tierces.txt)
+- [Inventaire des composants](sbom/) (SBOM, format CycloneDX)

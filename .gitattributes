@@ -1,0 +1,6 @@
+*.sh text eol=lf
+*.bat text eol=crlf
+*.dll binary
+*.bin binary
+livraison/voix/espeak-ng-data/** binary
+ui/vendor/** -text

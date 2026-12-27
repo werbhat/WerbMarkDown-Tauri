@@ -1,0 +1,22 @@
+target/
+src-tauri/gen/
+dist/
+*.pfx
+*.p12
+*.key
+
+# Sources privées : jamais suivies par git
+/.vscode/
+/core/
+/livraison/
+/outils/
+/src-tauri/
+/tests/
+/ui/
+*.rs
+Cargo.toml
+Cargo.lock
+/CLAUDE.md
+/construire.bat
+/tester.bat
+/README-technique.md
