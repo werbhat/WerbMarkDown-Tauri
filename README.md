@@ -5,11 +5,15 @@ Développé par @WerbHat.
 
 ## Télécharger la version 2.6.0
 
-| Système | Fichier |
-|---|---|
-| Windows 10 et 11 (64 bits) | [WerbMarkDown-light-v2.6.0.zip](livrable/WerbMarkDown-light-v2.6.0.zip) |
-| Debian 12, Ubuntu 24.04 et plus récents (64 bits) | [WerbMarkDown-light-linux-v2.6.0.deb](livrable/WerbMarkDown-light-linux-v2.6.0.deb) |
-| Autre Linux 64 bits avec WebKitGTK 4.1 | [WerbMarkDown-light-linux-v2.6.0.tar.gz](livrable/WerbMarkDown-light-linux-v2.6.0.tar.gz) |
+Deux éditions, avec les mêmes fonctions :
+- **light** : la plus légère (environ 6 Mo) ;
+- **voix** : ajoute la lecture à voix haute, en français et en anglais (17 à 23 Mo, plus 326 Mo à télécharger une seule fois depuis l'application).
+
+| Système | Édition light | Édition voix |
+|---|---|---|
+| Windows 10 et 11 (64 bits) | [WerbMarkDown-light-v2.6.0.zip](livrable/WerbMarkDown-light-v2.6.0.zip) | [WerbMarkDown-voix-v2.6.0.zip](livrable/WerbMarkDown-voix-v2.6.0.zip) |
+| Debian 12, Ubuntu 24.04 et plus récents (64 bits) | [WerbMarkDown-light-linux-v2.6.0.deb](livrable/WerbMarkDown-light-linux-v2.6.0.deb) | [WerbMarkDown-voix-linux-v2.6.0.deb](livrable/WerbMarkDown-voix-linux-v2.6.0.deb) |
+| Autre Linux 64 bits avec WebKitGTK 4.1 | [WerbMarkDown-light-linux-v2.6.0.tar.gz](livrable/WerbMarkDown-light-linux-v2.6.0.tar.gz) | [WerbMarkDown-voix-linux-v2.6.0.tar.gz](livrable/WerbMarkDown-voix-linux-v2.6.0.tar.gz) |
 
 Sur la page du fichier, cliquez sur le bouton de téléchargement (« Download raw file »).
 
@@ -17,14 +21,14 @@ Sur la page du fichier, cliquez sur le bouton de téléchargement (« Download r
 
 ### Windows
 1. Extrayez le zip dans le dossier de votre choix.
-2. Lancez `WerbMarkDown.exe`. Aucune installation n'est nécessaire.
+2. Lancez `WerbMarkDown.exe`. Aucune installation n'est nécessaire. Pour l'édition voix, gardez tous les fichiers du dossier ensemble.
 
 L'application n'est pas signée. Si Windows affiche « Windows a protégé votre ordinateur », cliquez sur « Informations complémentaires », puis sur « Exécuter quand même ».
 
 Si la fenêtre ne s'ouvre pas sous Windows 10, installez [WebView2](https://developer.microsoft.com/microsoft-edge/webview2/), le composant d'affichage gratuit de Microsoft. Il est déjà présent dans Windows 11.
 
 ### Linux
-- **Paquet** : `sudo apt install ./WerbMarkDown-light-linux-v2.6.0.deb`, puis ouvrez « WerbMarkDown » depuis le menu.
+- **Paquet** : `sudo apt install ./WerbMarkDown-light-linux-v2.6.0.deb` (ou `voix`), puis ouvrez « WerbMarkDown » depuis le menu. Une seule des deux éditions peut être installée à la fois.
 - **Archive** : extrayez-la, puis lancez `./werbmarkdown`.
 
 ## Ce que fait WerbMarkDown
@@ -35,6 +39,7 @@ Si la fenêtre ne s'ouvre pas sous Windows 10, installez [WebView2](https://deve
 - **Convertir** : une page web ou un fichier HTML devient un document Markdown.
 - **Assembler** : plusieurs documents Markdown, HTML, PDF et images réunis en un seul PDF ou un seul Markdown.
 - **Imprimer** ou exporter en PDF.
+- **Écouter** (édition voix) : lecture à voix haute, avec choix de la voix et de la vitesse.
 
 Appuyez sur **F1** pour ouvrir l'aide : prise en main, syntaxe Markdown et raccourcis clavier.
 
@@ -42,7 +47,7 @@ Pour un PDF assemblé fidèle, avec les diagrammes, il faut Edge ou Chrome (ou C
 
 ## Vie privée
 
-Vos documents restent sur votre ordinateur. L'application ne se connecte à Internet que si vous lui demandez de convertir une page web, et les images distantes d'un document ne sont pas chargées.
+Vos documents restent sur votre ordinateur. L'application ne se connecte à Internet que si vous lui demandez de convertir une page web ou, dans l'édition voix, de télécharger la voix. Les images distantes d'un document ne sont pas chargées, et la lecture à voix haute se fait entièrement sur votre ordinateur.
 
 ## Vérifier le téléchargement
 

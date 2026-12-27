@@ -1,3 +1,6 @@
 53b5c1efc13e92b7cdb499379e5745f34972eff5260e31cc6121c004003bd5b7  WerbMarkDown-light-v2.6.0.zip
+15ca5c2fd93d660e2db186257e0861199fb46e379120689fd74ded523f9d9029  WerbMarkDown-voix-v2.6.0.zip
 3cab56489ea66659a0c31b28ec94836124a77776cf006833249226d5895e8e5b  WerbMarkDown-light-linux-v2.6.0.deb
+1d529472d2e8ebde1ea3f6af6fe17215eea4ee1120ca835e3ca39f92dea32c47  WerbMarkDown-voix-linux-v2.6.0.deb
 c9523afbcf3621f8cd4aabd0aac279b32625d8f2218ceaa512d474e30310a5de  WerbMarkDown-light-linux-v2.6.0.tar.gz
+2979074affb656adf6e4a6d538fb8e1fef2a83ac0c725eba7d4ff3b390f378c8  WerbMarkDown-voix-linux-v2.6.0.tar.gz
