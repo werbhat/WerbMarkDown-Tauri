@@ -4,6 +4,8 @@ dist/
 *.pfx
 *.p12
 *.key
+*.jks
+*.keystore
 
 # Sources privées : jamais suivies par git
 /.vscode/
@@ -20,3 +22,6 @@ Cargo.lock
 /construire.bat
 /tester.bat
 /README-technique.md
+/construire-android.bat
+/signer-android.bat
+/creer-cle-android.bat

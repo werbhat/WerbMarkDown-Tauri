@@ -1,10 +1,10 @@
 {
   "bomFormat": "CycloneDX",
   "specVersion": "1.5",
-  "serialNumber": "urn:uuid:e25620ec-d291-4e4f-85ab-df730f8d43fa",
+  "serialNumber": "urn:uuid:fa22a775-52c3-4ee6-84ff-16f254934b16",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-27T17:13:50.134Z",
+    "timestamp": "2026-12-29T08:46:39.950Z",
     "authors": [
       {
         "name": "@WerbHat"
@@ -12,9 +12,9 @@
     ],
     "component": {
       "type": "application",
-      "bom-ref": "pkg:cargo/werbmarkdown@2.6.0",
+      "bom-ref": "pkg:cargo/werbmarkdown@2.7.0",
       "name": "WerbMarkDown (light-linux)",
-      "version": "2.6.0"
+      "version": "2.7.0"
     }
   },
   "components": [
@@ -5519,9 +5519,9 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:cargo/werb-core@2.6.0",
+      "bom-ref": "pkg:cargo/werb-core@2.7.0",
       "name": "werb-core",
-      "version": "2.6.0",
+      "version": "2.7.0",
       "scope": "required"
     },
     {
@@ -9009,7 +9009,7 @@
       "dependsOn": []
     },
     {
-      "ref": "pkg:cargo/werb-core@2.6.0",
+      "ref": "pkg:cargo/werb-core@2.7.0",
       "dependsOn": [
         "pkg:cargo/ammonia@4.2.7",
         "pkg:cargo/base64@0.22.1",
@@ -9032,7 +9032,7 @@
       ]
     },
     {
-      "ref": "pkg:cargo/werbmarkdown@2.6.0",
+      "ref": "pkg:cargo/werbmarkdown@2.7.0",
       "dependsOn": [
         "pkg:cargo/native-tls@0.2.18",
         "pkg:cargo/serde@1.0.230",
@@ -9044,7 +9044,7 @@
         "pkg:cargo/tauri@2.13.1",
         "pkg:cargo/ureq@2.12.1",
         "pkg:cargo/url@2.5.9",
-        "pkg:cargo/werb-core@2.6.0",
+        "pkg:cargo/werb-core@2.7.0",
         "pkg:npm/highlight.js@11.13.0",
         "pkg:npm/mermaid@13.0.0",
         "pkg:npm/katex@0.19.4"

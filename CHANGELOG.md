@@ -5,6 +5,14 @@ Développé par @WerbHat
 Numérotation `MAJEURE.MINEURE.CORRECTIF` : correctif = défaut réparé, mineure = nouvelle fonction, majeure = changement incompatible.
 Le numéro se change à un seul endroit : `version` dans `[workspace.package]` du `Cargo.toml` racine.
 
+## 2.8.0 – 2026-12-29
+- Android : ouverture d'un dossier de fiches (coffre), retrouvé à chaque lancement. Volet avec sous-dossiers en couleur, recherche dans les noms et les textes,
+  création d'une fiche dans un dossier, favoris, liens entre fiches, liens `[[Page]]` et images voisines.
+- Windows et Linux : aucun changement visible.
+
+## 2.7.0 – 2026-12-29
+- Panneau des dossiers : un fond de couleur par niveau de dossier et de sous-dossier, dans tous les thèmes.
+
 ## 2.6.0 – 2026-12-27
 - Aide intégrée (bouton « ? Aide » ou F1) : rubriques par fonction, syntaxe Markdown, raccourcis, avec recherche. Elle s'ouvre sur le module affiché.
 - F1 ouvre désormais l'aide ; « À propos » reste accessible par le logo.
