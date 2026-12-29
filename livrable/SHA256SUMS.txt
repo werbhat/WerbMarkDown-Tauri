@@ -4,3 +4,4 @@ dc386cb927b074741c909e0dcb098b462543bf52b85b4ed74dac1405fcc88ce5  WerbMarkDown-l
 54f12c68c1f593bae1237610314ee2c0da31295a5080c5e155305daf3558c140  WerbMarkDown-voix-linux-v2.7.0.deb
 356d6e7258e7111d3f1250c8b6cea432e59dbea0fd8a63bb982fddb045163b9d  WerbMarkDown-light-linux-v2.7.0.tar.gz
 44e40cc39fcb0c58adc93afd9b24b939a1e64ced1d03a9430c9364a2c96243f7  WerbMarkDown-voix-linux-v2.7.0.tar.gz
+36d9356f61068cb6a37afc70f8496096db64f457b1005fda07c74367fc270d9a  WerbMarkDown-light-android-arm64-v2.8.0.apk

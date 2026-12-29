@@ -1,9 +1,11 @@
 # WerbMarkDown
 
-Lecteur et éditeur Markdown, convertisseur HTML et assembleur de documents, pour Windows et Linux.
+Lecteur et éditeur Markdown, convertisseur HTML et assembleur de documents, pour Windows et Linux. Lecteur et éditeur de fiches sur Android (prototype).
 Développé par @WerbHat.
 
-## Télécharger la version 2.7.0
+## Télécharger
+
+Version 2.7.0 pour Windows et Linux, 2.8.0 pour Android.
 
 Deux éditions, avec les mêmes fonctions :
 - **light** : la plus légère (environ 6 Mo) ;
@@ -14,6 +16,7 @@ Deux éditions, avec les mêmes fonctions :
 | Windows 10 et 11 (64 bits) | [WerbMarkDown-light-v2.7.0.zip](livrable/WerbMarkDown-light-v2.7.0.zip) | [WerbMarkDown-voix-v2.7.0.zip](livrable/WerbMarkDown-voix-v2.7.0.zip) |
 | Debian 12, Ubuntu 24.04 et plus récents (64 bits) | [WerbMarkDown-light-linux-v2.7.0.deb](livrable/WerbMarkDown-light-linux-v2.7.0.deb) | [WerbMarkDown-voix-linux-v2.7.0.deb](livrable/WerbMarkDown-voix-linux-v2.7.0.deb) |
 | Autre Linux 64 bits avec WebKitGTK 4.1 | [WerbMarkDown-light-linux-v2.7.0.tar.gz](livrable/WerbMarkDown-light-linux-v2.7.0.tar.gz) | [WerbMarkDown-voix-linux-v2.7.0.tar.gz](livrable/WerbMarkDown-voix-linux-v2.7.0.tar.gz) |
+| Android 7 et plus récents (téléphones 64 bits), prototype | [WerbMarkDown-light-android-arm64-v2.8.0.apk](livrable/WerbMarkDown-light-android-arm64-v2.8.0.apk) | – |
 
 Sur la page du fichier, cliquez sur le bouton de téléchargement (« Download raw file »).
 
@@ -31,6 +34,14 @@ Si la fenêtre ne s'ouvre pas sous Windows 10, installez [WebView2](https://deve
 - **Paquet** : `sudo apt install ./WerbMarkDown-light-linux-v2.7.0.deb` (ou `voix`), puis ouvrez « WerbMarkDown » depuis le menu. Une seule des deux éditions peut être installée à la fois.
 - **Archive** : extrayez-la, puis lancez `./werbmarkdown`.
 
+### Android
+1. Ouvrez le fichier `.apk` sur le téléphone. Si Android le demande, autorisez l'installation depuis cette source.
+2. Touchez « Ouvrir un dossier » et choisissez celui de vos fiches. Il revient à chaque lancement.
+
+Android refuse l'accès à la racine du téléphone et au dossier « Téléchargements » : placez vos fiches dans un dossier à elles, par exemple dans « Documents ».
+
+L'application Android permet de lire, écrire, chercher, imprimer et suivre les liens entre fiches. Le convertisseur, l'assembleur, les espaces de travail et la voix n'y sont pas encore.
+
 ## Ce que fait WerbMarkDown
 
 - **Lire** : onglets, sommaire, thèmes clairs et sombres, code coloré, diagrammes Mermaid et formules.
@@ -47,7 +58,7 @@ Pour un PDF assemblé fidèle, avec les diagrammes, il faut Edge ou Chrome (ou C
 
 ## Vie privée
 
-Vos documents restent sur votre ordinateur. L'application ne se connecte à Internet que si vous lui demandez de convertir une page web ou, dans l'édition voix, de télécharger la voix. Les images distantes d'un document ne sont pas chargées, et la lecture à voix haute se fait entièrement sur votre ordinateur.
+Vos documents restent sur votre appareil. L'application ne se connecte à Internet que si vous lui demandez de convertir une page web ou, dans l'édition voix, de télécharger la voix. Les images distantes d'un document ne sont pas chargées, et la lecture à voix haute se fait entièrement sur votre ordinateur.
 
 ## Vérifier le téléchargement
 
