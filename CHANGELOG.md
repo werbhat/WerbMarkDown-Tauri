@@ -5,6 +5,15 @@ Développé par @WerbHat
 Numérotation `MAJEURE.MINEURE.CORRECTIF` : correctif = défaut réparé, mineure = nouvelle fonction, majeure = changement incompatible.
 Le numéro se change à un seul endroit : `version` dans `[workspace.package]` du `Cargo.toml` racine.
 
+## 2.9.1 – 2027-01-02
+- Sécurité : un document à l'entête YAML piégé (imbrication extrême, alias multipliés) ne ferme plus l'application quand on l'ouvre.
+  Son entête est affiché comme du texte ordinaire.
+
+## 2.9.0 – 2027-01-02
+- Panneau des dossiers, sur ordinateur et Android : tri par « ordre conseillé », lu dans le champ `ordre` de l'entête YAML (entier de 1 à 999999).
+  Le choix « Trier par » (ordre conseillé ou nom) est mémorisé, et n'apparaît que si un document a un ordre.
+- Les ordres sont lus après l'affichage, sans le retarder : seuls les 16 premiers Ko de chaque document le sont.
+
 ## 2.8.0 – 2026-12-29
 - Android : ouverture d'un dossier de fiches (coffre), retrouvé à chaque lancement. Volet avec sous-dossiers en couleur, recherche dans les noms et les textes,
   création d'une fiche dans un dossier, favoris, liens entre fiches, liens `[[Page]]` et images voisines.

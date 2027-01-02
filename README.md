@@ -5,7 +5,7 @@ Développé par @WerbHat.
 
 ## Télécharger
 
-Version 2.7.0 pour Windows et Linux, 2.8.0 pour Android.
+Version 2.9.1 pour Windows, Linux et Android.
 
 Deux éditions, avec les mêmes fonctions :
 - **light** : la plus légère (environ 6 Mo) ;
@@ -13,10 +13,10 @@ Deux éditions, avec les mêmes fonctions :
 
 | Système | Édition light | Édition voix |
 |---|---|---|
-| Windows 10 et 11 (64 bits) | [WerbMarkDown-light-v2.7.0.zip](livrable/WerbMarkDown-light-v2.7.0.zip) | [WerbMarkDown-voix-v2.7.0.zip](livrable/WerbMarkDown-voix-v2.7.0.zip) |
-| Debian 12, Ubuntu 24.04 et plus récents (64 bits) | [WerbMarkDown-light-linux-v2.7.0.deb](livrable/WerbMarkDown-light-linux-v2.7.0.deb) | [WerbMarkDown-voix-linux-v2.7.0.deb](livrable/WerbMarkDown-voix-linux-v2.7.0.deb) |
-| Autre Linux 64 bits avec WebKitGTK 4.1 | [WerbMarkDown-light-linux-v2.7.0.tar.gz](livrable/WerbMarkDown-light-linux-v2.7.0.tar.gz) | [WerbMarkDown-voix-linux-v2.7.0.tar.gz](livrable/WerbMarkDown-voix-linux-v2.7.0.tar.gz) |
-| Android 7 et plus récents (téléphones 64 bits), prototype | [WerbMarkDown-light-android-arm64-v2.8.0.apk](livrable/WerbMarkDown-light-android-arm64-v2.8.0.apk) | – |
+| Windows 10 et 11 (64 bits) | [WerbMarkDown-light-v2.9.1.zip](livrable/WerbMarkDown-light-v2.9.1.zip) | [WerbMarkDown-voix-v2.9.1.zip](livrable/WerbMarkDown-voix-v2.9.1.zip) |
+| Debian 12, Ubuntu 24.04 et plus récents (64 bits) | [WerbMarkDown-light-linux-v2.9.1.deb](livrable/WerbMarkDown-light-linux-v2.9.1.deb) | [WerbMarkDown-voix-linux-v2.9.1.deb](livrable/WerbMarkDown-voix-linux-v2.9.1.deb) |
+| Autre Linux 64 bits avec WebKitGTK 4.1 | [WerbMarkDown-light-linux-v2.9.1.tar.gz](livrable/WerbMarkDown-light-linux-v2.9.1.tar.gz) | [WerbMarkDown-voix-linux-v2.9.1.tar.gz](livrable/WerbMarkDown-voix-linux-v2.9.1.tar.gz) |
+| Android 7 et plus récents (téléphones 64 bits), prototype | [WerbMarkDown-light-android-arm64-v2.9.1.apk](livrable/WerbMarkDown-light-android-arm64-v2.9.1.apk) | – |
 
 Sur la page du fichier, cliquez sur le bouton de téléchargement (« Download raw file »).
 
@@ -31,7 +31,7 @@ L'application n'est pas signée. Si Windows affiche « Windows a protégé votre
 Si la fenêtre ne s'ouvre pas sous Windows 10, installez [WebView2](https://developer.microsoft.com/microsoft-edge/webview2/), le composant d'affichage gratuit de Microsoft. Il est déjà présent dans Windows 11.
 
 ### Linux
-- **Paquet** : `sudo apt install ./WerbMarkDown-light-linux-v2.7.0.deb` (ou `voix`), puis ouvrez « WerbMarkDown » depuis le menu. Une seule des deux éditions peut être installée à la fois.
+- **Paquet** : `sudo apt install ./WerbMarkDown-light-linux-v2.9.1.deb` (ou `voix`), puis ouvrez « WerbMarkDown » depuis le menu. Une seule des deux éditions peut être installée à la fois.
 - **Archive** : extrayez-la, puis lancez `./werbmarkdown`.
 
 ### Android
@@ -46,7 +46,7 @@ L'application Android permet de lire, écrire, chercher, imprimer et suivre les 
 
 - **Lire** : onglets, sommaire, thèmes clairs et sombres, code coloré, diagrammes Mermaid et formules.
 - **Écrire** : aperçu en direct, et ruban de mise en forme (bouton « Aa ») qui insère les balises Markdown à votre place.
-- **S'organiser** : navigation dans vos dossiers, avec une couleur par niveau, recherche par nom et par contenu, favoris et espaces de travail.
+- **S'organiser** : navigation dans vos dossiers, avec une couleur par niveau, tri par nom ou par ordre conseillé, recherche par nom et par contenu, favoris et espaces de travail.
 - **Convertir** : une page web ou un fichier HTML devient un document Markdown.
 - **Assembler** : plusieurs documents Markdown, HTML, PDF et images réunis en un seul PDF ou un seul Markdown.
 - **Imprimer** ou exporter en PDF.
@@ -63,7 +63,7 @@ Vos documents restent sur votre appareil. L'application ne se connecte à Intern
 ## Vérifier le téléchargement
 
 Comparez l'empreinte de votre fichier avec celle de [SHA256SUMS.txt](livrable/SHA256SUMS.txt) :
-- Windows (PowerShell) : `Get-FileHash .\WerbMarkDown-light-v2.7.0.zip`
+- Windows (PowerShell) : `Get-FileHash .\WerbMarkDown-light-v2.9.1.zip`
 - Linux : `sha256sum --ignore-missing -c SHA256SUMS.txt`
 
 ## En savoir plus
