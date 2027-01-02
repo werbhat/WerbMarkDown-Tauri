@@ -1,7 +1,7 @@
-a39d1db79f11ea8c6df927d3247007ce89034443c4d8e66354eb9c7bdf223a85  WerbMarkDown-light-v2.9.1.zip
-5747c6961528a4802768939d91afeb30bfd1b0424e821c44d1fc94b629e2e632  WerbMarkDown-voix-v2.9.1.zip
-144cee943574ec3d36ae3fcc594b6da5a5d242b17d05e9a51abe217caef88850  WerbMarkDown-light-linux-v2.9.1.deb
-55ad85f91fcc09c13ef509f56d6692f94ed9f865814c316a7af56f2fd015653a  WerbMarkDown-voix-linux-v2.9.1.deb
-fb57637220409321fec8cb7806930618fdefbcef5146a86359ea5c547251f25d  WerbMarkDown-light-linux-v2.9.1.tar.gz
-08ea09563838ec0f0a1fff14bdce7a34954c732fb8112ee6a3098b29ff9e516b  WerbMarkDown-voix-linux-v2.9.1.tar.gz
-57b8b55bed124233d555f389f729ab8cfc0a760839a1f28b3f633d51e03b00b1  WerbMarkDown-light-android-arm64-v2.9.1.apk
+e31bd597c6f6d660a51c47a7cc8cf8e6e3e38b1bae0e6b7f89c81c8dd4274ee9  WerbMarkDown-light-v2.9.2.zip
+88a55b95b3f818fbd3ce396c194af5845c2f4b4432c56d51f6234326e232003b  WerbMarkDown-voix-v2.9.2.zip
+4880fdce32ef169db274fc7a27c726e303db4e338b241f10a1b7ea3aa2ce6731  WerbMarkDown-light-linux-v2.9.2.deb
+5c2524eb84ea3470a91e76d19bc4d22b0a326409d3bea1792c2b7534da112808  WerbMarkDown-voix-linux-v2.9.2.deb
+146b8cc1d82f2bc4bfeb5d3f71d9df9159e23db236117d17a7ce73ee6fc8431a  WerbMarkDown-light-linux-v2.9.2.tar.gz
+5dd5132e8d06259fa87e48729265e9c411c59db6cc8d821f42527d03940d3976  WerbMarkDown-voix-linux-v2.9.2.tar.gz
+bb37dd5cec39620fbd082390207cc887eb772e11c6dee0e7beb8879858181640  WerbMarkDown-light-android-arm64-v2.9.2.apk

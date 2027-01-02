@@ -5,6 +5,11 @@ Développé par @WerbHat
 Numérotation `MAJEURE.MINEURE.CORRECTIF` : correctif = défaut réparé, mineure = nouvelle fonction, majeure = changement incompatible.
 Le numéro se change à un seul endroit : `version` dans `[workspace.package]` du `Cargo.toml` racine.
 
+## 2.9.2 – 2027-01-02
+- Corrigé : les images locales écrites en HTML (`<img src="logo.png">`, `<picture>`) s'affichent, dans le lecteur comme dans les PDF.
+- Corrigé : `align` (gauche, centre, droite) est suivi sur les paragraphes, titres et blocs ; une image dont seule la hauteur est donnée la respecte.
+- Sécurité : une image désignée par un partage réseau (`\\serveur\…`) n'est plus chargée, car l'ouvrir contactait ce serveur.
+
 ## 2.9.1 – 2027-01-02
 - Sécurité : un document à l'entête YAML piégé (imbrication extrême, alias multipliés) ne ferme plus l'application quand on l'ouvre.
   Son entête est affiché comme du texte ordinaire.
